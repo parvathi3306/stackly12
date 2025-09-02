@@ -103,17 +103,17 @@
   }
 }
 [data-theme="dark"] .about-section {
-  background-color: #121212;
+  background-color: #111111;
 }
 
 [data-theme="dark"] .about-content {
-  background-color: #1e1e1e;
+  background-color: #1f1f1f;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
-  color: #e0e0e0;
+  color: #dcdcdc;
 }
 
 [data-theme="dark"] .about-content h2 {
-  color: #ffffff;
+  color: #fdfdfd;
 }
 
 [data-theme="dark"] .about-content p {
@@ -251,7 +251,7 @@
 }
 [data-theme="dark"] .mv-section {
   padding: 60px 20px;
-  background-color: #121212; /* dark background */
+  background-color: #111111; /* dark background */
 }
 
 [data-theme="dark"] .mv-container {
@@ -490,13 +490,13 @@
 }
 /* Dark Theme for Expert Team Section */
 [data-theme="dark"] .expert-team-section {
-  background-color: #1e1e1e;
+  background-color: #1f1f1f;
   box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
 }
 
 [data-theme="dark"] .expert-team-title,
 [data-theme="dark"] .expert-team-subtitle {
-  color: #e0e0e0;
+  color: #dcdcdc;
 }
 
 [data-theme="dark"] .expert-testimonials {
@@ -663,12 +663,12 @@
 
 /* Dark Theme for Testimonials */
 [data-theme="dark"] .testimonial-section {
-  background-color: #1e1e1e;
+  background-color: #1f1f1f;
   box-shadow: 0 0 18px rgba(255, 255, 255, 0.1);
 }
 
 [data-theme="dark"] .testimonial-title {
-  color: #e0e0e0;
+  color: #dcdcdc;
 }
 
 [data-theme="dark"] .testimonial-box-container {

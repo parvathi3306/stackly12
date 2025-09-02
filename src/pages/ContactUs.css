@@ -234,7 +234,7 @@
 }
 
 .contact-right button:hover {
-  background: #ffffff;
+  background: #fdfdfd;
   color: #007BFF;
 
 }
@@ -296,8 +296,8 @@
   }
 }
 [data-theme="dark"] .contact-full {
-  background-color: #121212;
-  color: #e0e0e0;
+  background-color: #111111;
+  color: #dcdcdc;
 }
 
 [data-theme="dark"] .contact-left img {
@@ -305,7 +305,7 @@
 }
 
 [data-theme="dark"] .contact-right {
-  background: #1e1e1e;
+  background: #1f1f1f;
   box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
   border-radius: 12px;
 }
@@ -317,7 +317,7 @@
 [data-theme="dark"] .contact-right input,
 [data-theme="dark"] .contact-right textarea {
   background-color: #2c2c2c;
-  color: #e0e0e0;
+  color: #dcdcdc;
   border: 1px solid #555;
 }
 
@@ -335,16 +335,16 @@
 
 [data-theme="dark"] .contact-right button {
   background: #64b5f6;
-  color: #121212;
+  color: #111111;
 }
 
 [data-theme="dark"] .contact-right button:hover {
   background: #90caf9;
-  color: #121212;
+  color: #111111;
 }
 
 [data-theme="dark"] .success-box {
-  background: #1e1e1e;
+  background: #1f1f1f;
   color: #a5d6a7;
 }
 

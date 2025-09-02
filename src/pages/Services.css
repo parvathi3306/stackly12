@@ -231,15 +231,15 @@
   }
 }
 [data-theme="dark"] .explore-services-section {
-  background-color: #121212;
+  background-color: #111111;
 }
 
 [data-theme="dark"] .explore-services-title {
-  color: #ffffff;
+  color: #fdfdfd;
 }
 
 [data-theme="dark"] .explore-service-card {
-  background-color: #1e1e1e;
+  background-color: #1f1f1f;
   box-shadow: 0 2px 12px rgba(255, 255, 255, 0.05);
 }
 
@@ -457,7 +457,7 @@
 
 }
 [data-theme="dark"] .process-section {
-  background-color: #121212;
+  background-color: #111111;
 }
 
 [data-theme="dark"] .rotating-circle {
@@ -465,11 +465,11 @@
 }
 
 [data-theme="dark"] .center-text {
-  color: #e0e0e0; /* light text */
+  color: #dcdcdc; /* light text */
 }
 
 [data-theme="dark"] .step {
-  background-color: #1e1e1e;
+  background-color: #1f1f1f;
   color: #ccc;
   box-shadow: 0 6px 20px rgba(255, 255, 255, 0.05);
 }
@@ -514,7 +514,7 @@
 
 /* Card Styling */
 .offering-item {
-  background: #ffffff;
+  background: #fdfdfd;
   border-radius: 12px;
   padding: 30px 20px;
   text-align: center;
@@ -565,15 +565,15 @@
   }
 }
 [data-theme="dark"] .offerings-section {
-  background: #121212;
+  background: #111111;
 }
 
 [data-theme="dark"] .offerings-section h2 {
-  color: #ffffff;
+  color: #fdfdfd;
 }
 
 [data-theme="dark"] .offering-item {
-  background: #1e1e1e;
+  background: #1f1f1f;
   box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
 }
 
@@ -712,15 +712,15 @@
   }
 }
 [data-theme="dark"] .timeline-section {
-  background: #121212;
+  background: #111111;
 }
 
 [data-theme="dark"] .timeline-title {
-  color: #ffffff;
+  color: #fdfdfd;
 }
 
 [data-theme="dark"] .timeline-step .icon {
-  background: #1e1e1e;
+  background: #1f1f1f;
   color: #4dabf7;
   box-shadow: 0 4px 10px rgba(255, 255, 255, 0.05);
 }
@@ -794,7 +794,7 @@
 }
 
 .cta-btn:hover {
-  background: #ffffff;
+  background: #fdfdfd;
   color: #0056ff;
 }
 
@@ -810,7 +810,7 @@
 
 /* ------------------------- DARK THEME ------------------------- */
 .dark-theme {
-  background-color: #121212;
+  background-color: #111111;
   color: #f0f0f0;
 }
 
@@ -833,7 +833,7 @@
 .dark-theme .btn-primary,
 .dark-theme .btn-secondary {
   background-color: #007bff;
-  color: #ffffff;
+  color: #fdfdfd;
 }
 
 .dark-theme .btn-primary:hover,
@@ -844,7 +844,7 @@
 
 /* Explore Services Section */
 .dark-theme .explore-services-section {
-  background-color: #1e1e1e;
+  background-color: #1f1f1f;
 }
 
 .dark-theme .explore-service-card {
@@ -859,7 +859,7 @@
 }
 
 .dark-theme .explore-service-label:hover {
-  color: #66b2ff;
+  color: #63b3ff;
 }
 
 /* Features Section */
@@ -882,7 +882,7 @@
 
 .dark-theme .step {
   background-color: #2a2a2a;
-  color: #e0e0e0;
+  color: #dcdcdc;
   box-shadow: 0 6px 20px rgba(255, 255, 255, 0.05);
 }
 
@@ -902,7 +902,7 @@
 }
 
 .dark-theme .offering-title {
-  color: #66b2ff;
+  color: #63b3ff;
 }
 
 .dark-theme .offering-desc {
@@ -911,12 +911,12 @@
 
 /* Timeline Section */
 .dark-theme .timeline-section {
-  background-color: #121212;
+  background-color: #111111;
 }
 
 .dark-theme .timeline-step .icon {
-  background-color: #1e1e1e;
-  color: #66b2ff;
+  background-color: #1f1f1f;
+  color: #63b3ff;
   box-shadow: 0 4px 10px rgba(255, 255, 255, 0.05);
 }
 
@@ -930,7 +930,7 @@
 }
 
 .dark-theme .cta-title {
-  color: #ffffff;
+  color: #fdfdfd;
 }
 
 .dark-theme .cta-text {

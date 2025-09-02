@@ -211,7 +211,7 @@
 }
 /* 🌙 Dark Theme for .cloud-section */
 [data-theme="dark"] .cloud-section {
-  background: linear-gradient(to right, #121212, #1c1c1c);
+  background: linear-gradient(to right, #111111, #1c1c1c);
 }
 
 [data-theme="dark"] .cloud-content h2 {
@@ -228,11 +228,11 @@
 
 [data-theme="dark"] .cloud-btn {
   background: #2196f3;
-  color: #ffffff;
+  color: #fdfdfd;
 }
 
 [data-theme="dark"] .cloud-btn:hover {
-  background: #ffffff;
+  background: #fdfdfd;
   color: #0d47a1;
 }
 
@@ -391,7 +391,7 @@ h2,
 }
 /* 🌙 Dark Theme: Cloud Services Timeline */
 [data-theme="dark"] .cloud-services-timeline {
-  background: #121212;
+  background: #111111;
 }
 
 [data-theme="dark"] .timeline h2 {
@@ -408,7 +408,7 @@ h2,
 
 [data-theme="dark"] .timeline-icon {
   background: #64b5f6;
-  color: #121212;
+  color: #111111;
   box-shadow: 0 0 0 rgba(0, 0, 0, 0); /* Reset default */
 }
 
@@ -417,7 +417,7 @@ h2,
 }
 
 [data-theme="dark"] .timeline-content h3 {
-  color: #e0e0e0;
+  color: #dcdcdc;
 }
 
 [data-theme="dark"] .timeline-content p {
@@ -437,7 +437,7 @@ h2,
 /*section 4 cloud benefis*/
 .cloud-benefits {
   padding: 5px 10%;
-  background: #ffffff;
+  background: #fdfdfd;
   text-align: center;
 }
 
@@ -505,8 +505,8 @@ h2,
 }
 /* 🌙 Dark Theme: Cloud Benefits */
 [data-theme="dark"] .cloud-benefits {
-  background: #121212;
-  color: #e0e0e0;
+  background: #111111;
+  color: #dcdcdc;
 }
 
 [data-theme="dark"] .cloud-benefits-container h2 {
@@ -518,7 +518,7 @@ h2,
 }
 
 [data-theme="dark"] .benefit-card {
-  background: #1e1e1e;
+  background: #1f1f1f;
   box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
 }
 
@@ -527,7 +527,7 @@ h2,
 }
 
 [data-theme="dark"] .benefit-card h3 {
-  color: #e0e0e0;
+  color: #dcdcdc;
 }
 
 [data-theme="dark"] .benefit-card p {
@@ -613,16 +613,16 @@ h2,
 }
 /* 🌙 Dark Theme for Cloud Services */
 [data-theme="dark"] #cloud-services {
-  background: #121212;
-  color: #e0e0e0;
+  background: #111111;
+  color: #dcdcdc;
 }
 
 [data-theme="dark"] #cloud-services h1 {
-  color: #e0e0e0;
+  color: #dcdcdc;
 }
 
 [data-theme="dark"] .card {
-  background: #1e1e1e;
+  background: #1f1f1f;
   box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
 }
 
@@ -682,7 +682,7 @@ h2,
 .contact-content h2 {
   font-size: 26px;
   margin-bottom: 15px;
-  color: #1e1e1e;
+  color: #1f1f1f;
 }
 
 .contact-content p {
@@ -709,8 +709,8 @@ h2,
 }
 /* 🌙 Dark Theme Overrides */
 [data-theme="dark"] .contact-section {
-  background-color: #121212;
-  color: #e0e0e0;
+  background-color: #111111;
+  color: #dcdcdc;
 }
 
 [data-theme="dark"] .background-img {
@@ -718,7 +718,7 @@ h2,
 }
 
 [data-theme="dark"] .contact-content {
-  background: #1e1e1e;
+  background: #1f1f1f;
   box-shadow: 0 8px 24px rgba(255, 255, 255, 0.05);
 }
 
@@ -786,7 +786,7 @@ h2,
 .contact-content h2 {
   font-size: 26px;
   margin-bottom: 15px;
-  color: #1e1e1e;
+  color: #1f1f1f;
 }
 
 .contact-content p {
@@ -803,22 +803,22 @@ h2,
   background-color: #0056ff;
   border-radius: 30px;
   text-decoration: none;
-  color: #ffffff;
+  color: #fdfdfd;
   font-weight: 500;
   transition: all 0.3s ease;
 }
 
 .cta-button:hover {
-  background: #ffffff;
+  background: #fdfdfd;
   color: blue;
 }
 [data-theme="dark"] .contact-section {
-  background-color: #121212;
-  color: #e0e0e0;
+  background-color: #111111;
+  color: #dcdcdc;
 }
 
 [data-theme="dark"] .contact-content {
-  background: #1e1e1e;
+  background: #1f1f1f;
   box-shadow: 0 8px 24px rgba(255, 255, 255, 0.05);
 }
 
@@ -832,11 +832,11 @@ h2,
 
 [data-theme="dark"] .cta-button {
   background-color: #64b5f6;
-  color: #121212;
+  color: #111111;
 }
 
 [data-theme="dark"] .cta-button:hover {
-  background: #ffffff;
+  background: #fdfdfd;
   color: #0056ff;
 }
 

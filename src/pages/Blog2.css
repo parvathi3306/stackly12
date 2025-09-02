@@ -1,6 +1,6 @@
 /* Root Colors (you can place this in index.css or global styles) */
 :root {
-  --background-color: #ffffff;
+  --background-color: #fdfdfd;
   --text-color: #000000;
   --accent-color: #007bff;
   --card-bg: #f5f7fa;
@@ -8,7 +8,10 @@
 
 html[data-theme='dark'] {
   --background-color: #121212;
-  --text-color: #ffffff;
+  --text-color: #fdfdfd
+  
+  
+  ;
   --accent-color: #1e90ff;
   --card-bg: #1f1f1f;
 }
@@ -107,7 +110,7 @@ body.dark-theme .cloud-native-point:hover {
 }
 
 body.dark-theme .cloud-native-link:hover {
-  color: #66b2ff;
+  color: #63b3ff;
   text-decoration: underline;
 }
 
@@ -118,5 +121,5 @@ body.dark-theme .cloud-native-card {
 }
 
 body.dark-theme .cloud-native-section {
-  background-color: #121212;
+  background-color: #111111;
 }
