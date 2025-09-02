@@ -1,3 +1,6 @@
+/* ============================= */
+/* Root Colors - Light & Dark */
+/* ============================= */
 :root {
   --background-color: #fdfdfd;
   --text-color: #000000;
@@ -12,13 +15,16 @@ html[data-theme="dark"] {
   --card-bg: #1f1f1f;
 }
 
+/* ============================= */
+/* AI & Data Section */
+/* ============================= */
 .ai-data-section {
   background-color: var(--background-color);
   color: var(--text-color);
   padding: 3rem 1rem;
   display: flex;
   justify-content: center;
-  transition: background-color 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .ai-data-card {
@@ -26,6 +32,7 @@ html[data-theme="dark"] {
   border-radius: 16px;
   padding: 2rem;
   max-width: 900px;
+  width: 100%;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   animation: fadeInUp 1s ease forwards;
@@ -46,6 +53,9 @@ html[data-theme="dark"] {
   opacity: 0;
 }
 
+/* ============================= */
+/* AI & Data Points */
+/* ============================= */
 .ai-point {
   background-color: rgba(0, 123, 255, 0.05);
   border-left: 4px solid var(--accent-color);
@@ -62,13 +72,16 @@ html[data-theme="dark"] {
   transform: scale(1.02);
 }
 
+/* ============================= */
+/* Read More Link */
+/* ============================= */
 .ai-read-more {
   display: inline-block;
   margin-top: 1rem;
   color: var(--accent-color);
   font-weight: bold;
   text-decoration: none;
-  transition: color 0.3s ease;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
 }
 
 .ai-read-more:hover {
@@ -76,7 +89,9 @@ html[data-theme="dark"] {
   text-decoration: underline;
 }
 
-/* Animation Keyframes */
+/* ============================= */
+/* Animations */
+/* ============================= */
 @keyframes fadeInUp {
   from {
     transform: translateY(40px);
@@ -89,18 +104,13 @@ html[data-theme="dark"] {
 }
 
 @keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
-
-
-
-/* Dark theme overrides using body.dark-theme */
+/* ============================= */
+/* Dark Theme Overrides */
+/* ============================= */
 body.dark-theme .ai-data-section {
   background-color: #111111;
   color: #fdfdfd;
@@ -108,21 +118,21 @@ body.dark-theme .ai-data-section {
 
 body.dark-theme .ai-data-card {
   background-color: #1f1f1f;
-  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.12);
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.08);
   color: #fdfdfd;
 }
 
 body.dark-theme .ai-data-card:hover {
-  box-shadow: 0 12px 28px rgba(255, 255, 255, 0.2);
+  box-shadow: 0 12px 28px rgba(255, 255, 255, 0.15);
 }
 
 body.dark-theme .ai-data-title {
-  color: #1e90ff;
+  color: var(--accent-color);
 }
 
 body.dark-theme .ai-point {
   background-color: rgba(30, 144, 255, 0.05);
-  border-left-color: #1e90ff;
+  border-left-color: var(--accent-color);
   color: #dcdcdc;
 }
 
@@ -131,7 +141,7 @@ body.dark-theme .ai-point:hover {
 }
 
 body.dark-theme .ai-read-more {
-  color: #1e90ff;
+  color: var(--accent-color);
 }
 
 body.dark-theme .ai-read-more:hover {
